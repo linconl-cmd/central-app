@@ -3,34 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eppi Cinema</title>
+  <meta name="description" content="Central de Apps do Linconl: baixe o APK do Eppi Cinema e do UniTV para celular, TV Box e Fire Stick.">
+  <meta name="theme-color" content="#0f1115">
+  <title>Central App - Downloads</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Central App</h1>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo" aria-hidden="true">&#9654;</span>
+      <h1>Central App</h1>
+    </div>
+    <p class="tagline">Toque no botão do seu aparelho e o download do APK começa na hora.</p>
   </header>
 
   <main>
-    <section class="content">
-      <h2>Linconl Central de Apps - Disponível <span>Eppi Cinema</span></h2>
-      <p>Baixe o Eppi Cinema para aproveitar o melhor do cinema onde quiser!</p>
-      <div class="download-links">
-        <a href="https://drive.google.com/uc?export=download&id=16QVaTFkn47V2lzbTEDSVpbDcZx2XKmj1" class="download-button">Baixar para TV Box e Fire Stick</a>
-        <a href="https://rebrand.ly/eppicelular" class="download-button">Baixar para Celular</a>
+    <!-- Como escolher -->
+    <section class="guide" aria-label="Qual versão baixar">
+      <div class="guide-item">
+        <span class="guide-icon" aria-hidden="true">&#128241;</span>
+        <div>
+          <strong>Celular / Tablet</strong>
+          <small>Android</small>
+        </div>
       </div>
-      <p>Baixe o Unitv o melhor do cinema e da tv  onde quiser!</p>
-      <div class="download-links">
-        <a href="https://drive.google.com/file/d/11UT_azpxKXDhebHfXqVyRNOtRQydssnZ/view?usp=sharing" class="download-button">Baixar para TV Box e Fire Stick</a>
-        <a href="https://drive.google.com/file/d/1hzrGmCTWpOt55nMo3RAC01IOYGSpQfU2/view?usp=sharing" class="download-button">Baixar para Celular</a>
+      <div class="guide-item">
+        <span class="guide-icon" aria-hidden="true">&#128250;</span>
+        <div>
+          <strong>TV Box / Fire Stick</strong>
+          <small>Android TV, Fire TV</small>
+        </div>
       </div>
     </section>
-    
+
+    <!-- Eppi Cinema -->
+    <article class="app-card" id="eppi">
+      <div class="app-head">
+        <div class="app-icon eppi" aria-hidden="true">E</div>
+        <div>
+          <h2>Eppi Cinema</h2>
+          <p>Filmes e séries onde você quiser.</p>
+        </div>
+      </div>
+      <div class="buttons">
+        <a class="btn" href="https://drive.google.com/uc?export=download&id=16QVaTFkn47V2lzbTEDSVpbDcZx2XKmj1" download>
+          <span class="btn-icon" aria-hidden="true">&#128250;</span>
+          <span class="btn-text">
+            <strong>TV Box e Fire Stick</strong>
+            <small>Eppi Cinema &middot; APK para TV</small>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">&#11015;</span>
+        </a>
+        <a class="btn" href="https://rebrand.ly/eppicelular" download>
+          <span class="btn-icon" aria-hidden="true">&#128241;</span>
+          <span class="btn-text">
+            <strong>Celular</strong>
+            <small>Eppi Cinema &middot; APK para Android</small>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">&#11015;</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- UniTV -->
+    <article class="app-card" id="unitv">
+      <div class="app-head">
+        <div class="app-icon unitv" aria-hidden="true">U</div>
+        <div>
+          <h2>UniTV</h2>
+          <p>Cinema e TV ao vivo onde você quiser.</p>
+        </div>
+      </div>
+      <div class="buttons">
+        <a class="btn" href="https://drive.google.com/uc?export=download&id=11UT_azpxKXDhebHfXqVyRNOtRQydssnZ" download>
+          <span class="btn-icon" aria-hidden="true">&#128250;</span>
+          <span class="btn-text">
+            <strong>TV Box e Fire Stick</strong>
+            <small>UniTV &middot; APK para TV</small>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">&#11015;</span>
+        </a>
+        <a class="btn" href="https://drive.google.com/uc?export=download&id=1hzrGmCTWpOt55nMo3RAC01IOYGSpQfU2" download>
+          <span class="btn-icon" aria-hidden="true">&#128241;</span>
+          <span class="btn-text">
+            <strong>Celular</strong>
+            <small>UniTV &middot; APK para Android</small>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">&#11015;</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Dica de instalação -->
+    <section class="tips">
+      <h3>Como instalar</h3>
+      <ol>
+        <li>Baixe o APK do seu aparelho.</li>
+        <li>Abra o arquivo baixado e, se pedir, permita <em>"Instalar apps desconhecidos"</em> para o navegador.</li>
+        <li>Toque em <strong>Instalar</strong> e abra o app.</li>
+      </ol>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2024 Eppi Cinema. Todos os direitos reservados.</p>
+    <p>&copy; <span id="year">2024</span> Central App. Todos os direitos reservados.</p>
     <p>Desenvolvido por Linconl Azevedo</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
