@@ -120,3 +120,12 @@ footer { text-align: center; padding: 1.5rem 1rem; color: var(--muted); font-siz
   .guide, .buttons { grid-template-columns: 1fr; }
   .brand h1 { font-size: 1.6rem; }
 }
+
+/* App desativado */
+.app-card.disabled { opacity: .55; filter: grayscale(1); }
+.app-card.disabled .btn { pointer-events: none; cursor: not-allowed; background: #3a3f4b; }
+.badge {
+  display: inline-block; margin-top: .35rem;
+  background: #3a3f4b; color: #fff;
+  font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+}
